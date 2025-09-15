@@ -1,0 +1,124 @@
+/* General body and background */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('/static/bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Dark overlay with 70% transparency */
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container for form/result */
+.container {
+  /* Dark, semi-transparent container for contrast */
+  background-color: rgba(30, 30, 30, 0.85);
+  border-radius: 15px;
+  padding: 30px 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4); /* Darker shadow for a lifted effect */
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Titles */
+h2 {
+  /* Light color for high contrast */
+  color: #eee;
+  font-size: 1.5rem;
+  margin: 0 0 5px;
+}
+
+/* Form labels and inputs */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  /* Light color for high contrast */
+  color: #ccc;
+  text-align: left;
+  margin-bottom: -10px;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  /* Darker input background and light text */
+  background-color: #444;
+  color: #fff;
+  border: 1px solid #555;
+  font-size: 0.85rem;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  /* Vibrant button color for a pop of contrast */
+  background-color: #ff7f50;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 5px;
+}
+
+button:hover {
+  background-color: #ff6347;
+}
+
+/* Result box */
+.result {
+  font-size: 1rem;
+  padding: 15px;
+  border-radius: 8px;
+  /* Dark result box with light text */
+  background-color: #333;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  /* Same vibrant color as the button */
+  background-color: #ff7f50;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+a:hover {
+  background-color: #ff6347;
+}

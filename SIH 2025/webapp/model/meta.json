@@ -1,0 +1,13 @@
+{
+  "features": [
+    "slope_angle",
+    "crack_density",
+    "displacement",
+    "strain",
+    "pore_pressure",
+    "rainfall",
+    "temperature",
+    "vibration"
+  ],
+  "label": "is_fall"
+}
